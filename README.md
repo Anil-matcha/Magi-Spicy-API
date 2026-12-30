@@ -8,6 +8,7 @@ Python, curl and JavaScript examples for the [Magi 2 Spicy API](https://muapi.ai
 
 ## Related Projects
 
+- [Magi Spicy API on Hugging Face](https://huggingface.co/Muapi/Magi-Spicy-API)
 - [Magi-2-API](https://github.com/Anil-matcha/Magi-2-API): standard Magi 2 and Magi 2.5 video API examples
 - [Magi-2.5-API](https://github.com/Anil-matcha/Magi-2.5-API): Python guide for Magi 2.5
 - [Vidu-Spicy-API](https://github.com/Anil-matcha/Vidu-Spicy-API): Vidu Spicy video examples
