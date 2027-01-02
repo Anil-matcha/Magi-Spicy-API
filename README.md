@@ -6,6 +6,17 @@ Python, curl and JavaScript examples for the [Magi 2 Spicy API](https://muapi.ai
 
 [Get an API key](https://muapi.ai/access-keys) · [API reference](https://muapi.ai/docs/api-reference)
 
+<!-- packages:start -->
+## 📦 Install
+
+| Model | Use | Install |
+| --- | --- | --- |
+| Magi 2 Spicy | JavaScript / TypeScript | [`npm install magi-2-spicy-api`](https://www.npmjs.com/package/magi-2-spicy-api) |
+| Magi 2 Spicy | n8n | community node [`n8n-nodes-magi-2-spicy-api`](https://www.npmjs.com/package/n8n-nodes-magi-2-spicy-api) |
+
+These call MuAPI's hosted API, which needs a [key](https://muapi.ai/access-keys); every run is billed.
+<!-- packages:end -->
+
 ## Related Projects
 
 - [Magi Spicy API on Hugging Face](https://huggingface.co/Muapi/Magi-Spicy-API)
